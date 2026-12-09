@@ -1,0 +1,21 @@
+
+# Build directories
+build/
+cmake-build-*/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Compiled files
+*.o
+*.a
+*.dylib
+*.so
+*.exe
+
+# Test output
+Testing/
